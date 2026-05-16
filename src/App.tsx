@@ -29,12 +29,10 @@ const menuData: MenuCategory[] = [
     name: 'Хинкали',
     icon: '🥟',
     items: [
-      { name: 'Хинкали с мясом телятины (1 шт)', price: 890, description: 'Классические грузинские, 40г', popular: true },
-      { name: 'Хинкали с мясом (5 шт)', price: 4480, description: 'Сочные, с бульоном внутри' },
-      { name: 'Хинкали с бараниной (5 шт)', price: 4780, description: 'С ароматными специями' },
-      { name: 'Хинкали с сыром (5 шт)', price: 3980, description: 'С сулугуни и зеленью' },
-      { name: 'Хинкали с грибами (5 шт)', price: 3980, description: 'Вегетарианские' },
-      { name: 'Хинкали жареные (5 шт)', price: 4680, description: 'Хрустящая корочка' },
+      { name: 'Хинкали из телятины', price: 3980, description: 'Классические грузинские', popular: true },
+      { name: 'Хинкали из баранины', price: 4780, description: 'С ароматными специями' },
+      { name: 'Хинкали с Чкмерули и соусом песто', price: 3470, description: 'С сулугуни и зеленью' },
+      { name: 'Хинкали с грибами и сыром сулугуни', price: 3980, description: 'Вегетарианские' },
     ]
   },
   {
@@ -42,12 +40,9 @@ const menuData: MenuCategory[] = [
     name: 'Хачапури',
     icon: '🧀',
     items: [
-      { name: 'Хачапури по-аджарски', price: 4770, description: 'Лодочка с яйцом и маслом', popular: true, image: '/images/hero.jpg' },
-      { name: 'Хачапури по-мегрельски', price: 4970, description: 'Двойной сыр внутри и снаружи' },
-      { name: 'Хачапури по-имеретински', price: 3790, description: 'Классический круглый' },
-      { name: 'Хачапури на шампуре', price: 3890, description: 'Сыр сулугуни на углях' },
-      { name: 'Пеновани', price: 2890, description: 'Слоёный хачапури' },
-      { name: 'Ачма', price: 3490, description: 'Грузинская лазанья с сыром' },
+      { name: 'Хачапури по-аджарски', price: 3970, description: 'Лодочка с яйцом и маслом', popular: true, image: '/images/hero.jpg' },
+      { name: 'Хачапури по-мегрельски', price: 4170, description: 'Двойной сыр внутри и снаружи' },
+      { name: 'BIG Хачапури по-аджарски', price: 9000, description: 'Большая лодочка с яйцом и маслом' },
     ]
   },
   {
@@ -55,12 +50,11 @@ const menuData: MenuCategory[] = [
     name: 'Горячие блюда',
     icon: '🔥',
     items: [
-      { name: 'Чкмерули из фермерского цыпленка', price: 4800, description: 'В сливочно-чесночном соусе', popular: true, image: '/images/chkmeruli.jpg' },
-      { name: 'Цыпленок табака', price: 4590, description: 'С аджикой и сацебели' },
-      { name: 'Чашушули из телятины', price: 4990, description: 'Острое рагу по-грузински', spicy: true },
-      { name: 'Оджахури со свининой', price: 4690, description: 'С картофелем и специями' },
-      { name: 'Чакапули из ягненка', price: 5490, description: 'С тархуном и ткемали', spicy: true },
-      { name: 'Кучмачи', price: 3890, description: 'Из потрошков с гранатом' },
+      { name: 'Чкмерули из фермерского цыпленка', price: 3970, description: 'В сливочно-чесночном соусе', popular: true, image: '/images/chkmeruli.jpg' },
+      { name: 'Цыпленок табака', price: 5570, description: 'С аджикой и сацебели' },
+      { name: 'Чашушули', price: 4990, description: 'Острое рагу по-грузински', spicy: true },
+      { name: 'Оджахури', price: 4290, description: 'С картофелем и специями' },
+      { name: 'Чакапули', price: 4490, description: 'С тархуном и ткемали', spicy: true },
     ]
   },
   {
@@ -68,13 +62,10 @@ const menuData: MenuCategory[] = [
     name: 'Шашлык и Мцвади',
     icon: '🍖',
     items: [
-      { name: 'Мцвади из каре ягненка', price: 4790, description: '200г', popular: true, image: '/images/shashlik.jpg' },
-      { name: 'Люля-кебаб из баранины', price: 3790, description: '200г, на мангале' },
-      { name: 'Люля-кебаб из телятины', price: 3690, description: '200г' },
-      { name: 'Шашлык из свиной шеи', price: 4290, description: '250г' },
-      { name: 'Шашлык из куриного бедра', price: 3490, description: '200г' },
-      { name: 'Стейк Рибай', price: 12000, description: '800г, мраморная говядина' },
-      { name: 'Форель на сковороде', price: 5380, description: 'С соусом тбилисури' },
+      { name: 'Мцвади Мцхемсурад', price: 4970, description: '200г', popular: true, image: '/images/shashlik.jpg' },
+      { name: 'Люля-кебаб из баранины', price: 3970, description: '200г, на мангале' },
+      { name: 'Люля-кебаб из курицы', price: 3770, description: '200г' },
+      { name: 'Стейк Рибай', price: 9980, description: '800г, мраморная говядина' },
     ]
   },
   {
@@ -82,10 +73,9 @@ const menuData: MenuCategory[] = [
     name: 'Супы',
     icon: '🍲',
     items: [
-      { name: 'Харчо из говядины', price: 2590, description: 'Острый, с орехами', spicy: true },
-      { name: 'Чихиртма', price: 2390, description: 'Куриный суп с яйцом' },
-      { name: 'Суп из чечевицы', price: 1990, description: 'Вегетарианский' },
-      { name: 'Хашлама', price: 3290, description: 'Баранина с овощами' },
+      { name: 'Харчо', price: 2990, description: 'Острый, с орехами', spicy: true },
+      { name: 'Чихиртма', price: 2890, description: 'Куриный суп с яйцом' },
+      { name: 'Хашлама', price: 2990, description: 'Баранина с овощами' },
     ]
   },
   {
@@ -93,12 +83,10 @@ const menuData: MenuCategory[] = [
     name: 'Холодные закуски',
     icon: '🥗',
     items: [
-      { name: 'Пхали ассорти (5 видов)', price: 3290, description: 'Шпинат, свекла, фасоль, баклажан, капуста' },
-      { name: 'Бадриджани', price: 2890, description: 'Рулетики из баклажан с орехами' },
-      { name: 'Сациви из курицы', price: 3190, description: 'В ореховом соусе' },
-      { name: 'Грузинский сыр ассорти', price: 3890, description: 'Сулугуни, имеретинский, копченый' },
+      { name: 'Пхали ассорти', price: 5480, description: 'Шпинат, свекла, фасоль, баклажан, капуста' },
+      { name: 'Бадриджани', price: 3880, description: 'Рулетики из баклажан с орехами' },
+      { name: 'Грузинский сыр ассорти', price: 4990, description: 'Сулугуни, имеретинский, копченый' },
       { name: 'Салат по-грузински', price: 2290, description: 'Помидоры, огурцы, орехи' },
-      { name: 'Тартар из говядины', price: 3990, description: 'По-грузински с ткемали' },
     ]
   },
   {
@@ -106,11 +94,9 @@ const menuData: MenuCategory[] = [
     name: 'Хлеб и Гарниры',
     icon: '🍞',
     items: [
-      { name: 'Шоти пури', price: 790, description: 'Грузинский лаваш из тандыра', popular: true },
-      { name: 'Мчади', price: 890, description: 'Кукурузные лепешки' },
-      { name: 'Картофель по-грузински', price: 1790, description: 'С аджикой' },
-      { name: 'Овощи на мангале', price: 2490, description: 'Баклажан, перец, помидор' },
-      { name: 'Лобио в горшочке', price: 2190, description: 'Красная фасоль' },
+      { name: 'Шоти пури', price: 780, description: 'Грузинский лаваш из тандыра', popular: true },
+      { name: 'Картофель по-грузински', price: 1880, description: 'С аджикой' },
+      { name: 'Картофель фри', price: 1280, description: 'Баклажан, перец, помидор' },
     ]
   },
   {
@@ -118,11 +104,11 @@ const menuData: MenuCategory[] = [
     name: 'Десерты',
     icon: '🍰',
     items: [
-      { name: 'Облачный хинкал', price: 2590, description: 'Фирменный десерт', popular: true },
-      { name: 'Наполеон по-грузински', price: 2190, description: 'С заварным кремом' },
-      { name: 'Пеламуши', price: 1890, description: 'Виноградный десерт' },
-      { name: 'Чурчхела ассорти', price: 1590, description: '3 штуки' },
-      { name: 'Мороженое домашнее', price: 1490, description: '3 шарика' },
+      { name: 'Облачный хинкал', price: 2390, description: 'Фирменный десерт', popular: true },
+      { name: 'Хинкали с сезонными ягодами', price: 2770, description: 'С ягодами' },
+      { name: 'Чизкейк "Egoiste"', price: 2290, description: 'Нежный десерт' },
+      { name: 'Чизкейк "New York"', price: 2290, description: 'Вкус New York' },
+      { name: 'Мороженое в ассортименте', price: 1690, description: '3 шарика' },
     ]
   },
   {
